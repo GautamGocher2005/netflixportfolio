@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix.com</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            max-width: 100vw;
+           
+        }
+       
+        
+        body{
+            background-color: black;
+            width: 100%;
+            overflow-x: hidden;
+        }
+        .main{
+            background-image: url('https://cdn.wallpapersafari.com/24/74/zgeTuV.jpg');
+            background-size: cover;
+            width: 100vw;
+            height: 90vh;
+            position: relative;
+            background-position: center;
+           filter: opacity(100%) ;
+           background-color: black;
+        }
+        .main::before{
+            content:"";
+            position: absolute;
+            top: 0%;
+            left: 0%;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        nav{
+            width: 80vw;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        nav span {
+            position: relative;
+            right: 200px;
+            top: 20px;
+        }
+       .language button{
+        position: relative;
+        left: 380px;
+        top: 15px;
+        height: 34px;
+        width: 120px;
+        font-size: 18px;
+        background-color: black;
+        color: aliceblue;
+        align-self: center;
+        border-radius: 5px;
+       }
+       .language i{
+        position: relative;
+        left: 264px;
+        top: 17px;
+       }
+       .signin button{
+        position: relative;
+        left: 100px;
+         top: 15px;
+         border-radius: 5px;
+        width: 80px;
+        font-size: 16px;
+        height: 35px;
+        color: aliceblue;
+        background-color: red;
+         border-radius: 5px;
+       }
+       .written{ max-width: 50vw;
+        color: white;
+        font-size: 40px;
+        position: relative;
+        top: 200px;
+        left: 450px;
+       filter: brightness(170%) saturate(50%);
+        text-shadow: 2px 2px 5px black;
+       }
+       .paragraph{ max-width: 100vw;
+        font-size: 25px;
+        position: relative;
+        left: 110px;
+        bottom: 40px;
+       }
+       .paragraph1{
+        font-size: 20px;
+        position: relative;
+        left: 30px;
+        bottom: 70px;
+       }
+       input{ padding: 6px;
+        width: 400px;
+        height: 40px;
+        background-color: black;
+        color: white;
+        position: relative;
+       bottom: 50px;
+       left: 40px;
+       font-size: 18px;
+       }
+       button{font-size: 25px;
+        width: 180px;
+        height: 50px;
+        position: relative;
+        bottom: 48px;
+        left: 45px;
+        background-color: red;
+        color: aliceblue;
+       }
+       .trending{ max-width: 100vw;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        height: 100vh;
+       }
+      .hmm h3{ max-width: 50vw;
+        color: azure;
+        font-size: 30px;
+        position: relative;
+        top: 40px;
+        left: 70px;
+       }
+       .round img{
+        height: 250px;
+        width: 200px;
+        border-radius: 10px;
+        position: relative;
+        bottom: 130px;
+       }
+        
+       .reason{display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        position: relative;
+        bottom: 320px;
+       }
+       .round1{
+        color: aliceblue;
+        height: 300px;
+        width: 320px;
+         background-color: rgb(2, 8, 34);
+          font-size: 20px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content: space-around;
+            border-radius: 10px;
+       }
+       
+       .reason1{ 
+         max-width: 80vw;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        position: relative;
+        left: 150px;
+        bottom: 200px;
+       }
+       .hmm2 h3{ max-width: 50vw;
+        color: azure;
+        font-size: 30px;
+        position: relative;
+        bottom: 250px;
+        left: 150px;
+    }
+        .round2{max-width: 80vw;
+             color: aliceblue;
+            height: 50px;
+             display: flex;
+             padding: 20px;
+            flex-direction: column;
+            width: 1200px;
+            background-color: rgb(42, 44, 46);
+            font-size: 25px;
+            
+        
+        }
+          .hmm3 p{ max-width: 600px;
+            color: aliceblue;
+            position: relative;
+            bottom: 130px;
+            font-size: 18px;
+            left: 500px;
+          }
+          .email input{ font-size: 20px;
+            width: 600px;
+            position: relative;
+            left: 400px;
+            height: 50px;
+            bottom: 100px;
+          }
+          .email button{
+            position: relative;
+            left: 410px;
+            bottom: 95px;
+            width: 200px;
+            height: 60px;
+          }
+          footer{ 
+            position: relative;
+            right: 100px;
+            gap: 40px;
+            font-size: 20px;
+            width: 100vw;
+            height: 450px;
+            max-width: 80vw;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        
+    }
+    footer a{ position: relative;
+        left: 200px;
+        bottom: 200PX;
+        color: rgb(215, 225, 235);
+    }
+    .hmm4{ 
+         font-size: 20px;
+        position: relative;
+        left: 160px;
+        bottom: 50px;
+        max-width: 50vw;
+        color: white;
+    }
+    
+    .footer button{  background-color: rgb(34, 35, 37);
+        position: relative;
+        bottom: 300px;
+        left: 160px;
+        width: 140px;
+         max-width: 100vw;
+        height: 40px;
+        font-size: 20px;
+    }
+    .footer h4{ 
+        max-width: 100vw;
+        position: relative;
+        left: 164px;
+        bottom: 240px;
+        color: aliceblue;
+        font-size: 18px;
+    }
+    .footer p{ max-width: 100%;
+        color: aliceblue;
+        position: relative;
+         left: 164px;
+         bottom: 200px;
+    }
+    .round:hover{
+        transform: scale(1.05);
+      }
+     .round2:hover{ transition: 0.7s ;
+        background-color: rgb(68, 68, 68);
+     }
+     .round1 h2{
+        padding: 20px;
+     }
+     .round1 h4{
+        padding: 10px;
+        margin-bottom: 20px;
+        line-height: 30px;
+     }
+     
+      
+      
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    
+    <div class="main">
+        <nav>
+        <span><img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Logonetflix.png"
+     alt="Netflix"
+     style="height:50px;" width="150px"></span>
+     <div class="language"><button>English</button><i class="fa-solid fa-language" style="color:white;"></i></div>
+     <div class="signin"><button>sign in</button></div>
+        </nav>
+        <div class="written">
+          <h1>Unlimited movies,</h1>
+          <h1>shows, and more</h1> <br>
+         <div class="paragraph"><p>Starts at ₹149. Cancel at any time.</p></div> <br>
+         <div class="paragraph1"><p>Ready to watch ? Enter your email or restart your membership</p></div>
+          <input type="text" placeholder="Email address">
+          <button>Get Started ></button>
+        </div>
+    </div>
+     <div class="hmm"><h3>Trending Now</h3></div>
+    <div class="trending">
+          <div class="round">
+            <img src="https://assetscdn1.paytm.com/images/cinema/Dhurandhar_Poster-a9676ae0-5a61-11f0-b109-2d6716fa40ab.jpg?format=webp" alt="">
+          </div>
+          <div class="round">
+            <img src="https://bingeddata.s3.amazonaws.com/uploads/2021/01/One-Piece-2023-English-Web-Series-Streaming-Watch-Online.jpg" alt="">
+          </div>
+          <div class="round">
+            <img src="https://m.media-amazon.com/images/M/MV5BMGE5Y2ZiNWYtODA4Mi00M2YxLWFjNzQtZWVmZDRiNmE1YjVjXkEyXkFqcGc@._V1_.jpg" alt="">
+          </div>
+          <div class="round">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.uK52BHUFzA2bBYYAejKTFwHaK9?w=500&h=740&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+          </div>
+          <div class="round">
+            <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/fc583b4c-ef29-4a91-baa0-f33509264eda/djn8d3p-d5e618af-e39b-4ff9-af0e-6b82a622a637.jpg/v1/fill/w_1024,h_1536,q_75,strp/stranger_things_season_1_cover_art_by_cinemaloungellc_djn8d3p-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2ZjNTgzYjRjLWVmMjktNGE5MS1iYWEwLWYzMzUwOTI2NGVkYVwvZGpuOGQzcC1kNWU2MThhZi1lMzliLTRmZjktYWYwZS02YjgyYTYyMmE2MzcuanBnIiwiaGVpZ2h0IjoiPD0xNTM2Iiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uud2F0ZXJtYXJrIl0sIndtayI6eyJwYXRoIjoiXC93bVwvZmM1ODNiNGMtZWYyOS00YTkxLWJhYTAtZjMzNTA5MjY0ZWRhXC9jaW5lbWFsb3VuZ2VsbGMtNC5wbmciLCJvcGFjaXR5Ijo5NSwicHJvcG9ydGlvbnMiOjAuNDUsImdyYXZpdHkiOiJjZW50ZXIifX0.-kkgOufct6XP-arFCmN_idEau4wNOUKN_mlV7AYkoro" alt="">
+          </div>
+            <div class="round">
+                <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/256f4de7-769d-483f-939e-0cfce3ef634a/dfoubsz-72271f88-fe2f-475c-840a-da696183bdb4.png/v1/fill/w_1280,h_1708,q_80,strp/oppenheimer_poster_by_pronob10_dfoubsz-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTcwOCIsInBhdGgiOiJcL2ZcLzI1NmY0ZGU3LTc2OWQtNDgzZi05MzllLTBjZmNlM2VmNjM0YVwvZGZvdWJzei03MjI3MWY4OC1mZTJmLTQ3NWMtODQwYS1kYTY5NjE4M2JkYjQucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.LoEBgwaxpwqWzdmEOJWjN2Jn3nRYhzWSE_SxCcq2A44" alt="">
+            </div>
+    </div>
+    
+    <div class="hmm1"><h3>More reason to join</h3></div>
+    <div class="reason">
+        <div class="round1">
+            <h2>Enjoy on your TV</h2>
+            <h4>Watch on smart TVs, PlayStation,<br>Xbox, chromecast,Apple TV,Blu- <br>ray players and more.</h4>
+        </div>
+        <div class="round1">
+            <h2>Watch and Download shows offline</h2>
+            <h4>Save your favourates easily and<br>always have something to watchbr
+            in your laptops and phone</h4>
+        </div>
+        <div class="round1">
+            <h2>Watch everywhere</h2>
+            <h4>Stream unlimited movies and TV<br>shows on your phone,tablet,laptop <br> and TV.</h4>
+        </div>
+        <div class="round1">
+            <h2>Create profiles for kids</h2>
+            <h4>Send kids on adventures with their<br>favorate characters in a space <br>made just for them_free with your <br>membership.</h4>
+        </div>
+    </div>
+    <div class="hmm2"><h3>Frequently Asked Questions</h3></div>
+    <div class="reason1">
+        <div class="round2">
+            <p>What is Netflix</p>
+        </div> <br>
+        <div class="round2">
+            <p>How much does Netflix cost?</p>
+        </div> <br>
+        <div class="round2">
+            <p>Where can I watch?</p>
+        </div> <br>
+        <div class="round2">
+            <p>How do I cancel?</p>
+        </div> <br>
+        <div class="round2">
+            <p>What can I watch on Netflix</p>
+        </div> <br>
+        <div class="round2">
+            <p>Is Netflix good for kids?</p>
+        </div>
+
+    </div>
+    <div class="hmm3"><p>Ready to watch?Enter your email to create or restart your membership.</p></div>
+    <div class="email">
+        <input type="text" placeholder="Email address"> <button>Get Started</button>
+    </div>
+    <div class="hmm4"><p>Questions?Call 000-800-919-1743</p></div>
+    <footer>
+<div class="gujjar">
+    <p><a href="">FAQ</a></p>
+    <p><a href="">Investor Relations</a></p>
+    <p><a href="">Privacy</a></p>
+    <p><a href="">Speed test</a></p>
+</div>
+<div class="gujjar">
+    <p><a href="">Help center</a></p>
+    <p><a href="">Jobs</a></p>
+    <p><a href="">Cookie Preferences</a></p>
+    <p><a href="">Legal Notices</a></p>
+</div>
+<div class="gujjar">
+    <p><a href="">Accounts</a></p>
+    <p><a href="">Way to watch</a></p>
+    <p><a href="">Corporate information</a></p>
+    <p><a href="">Speed test</a></p>
+</div>
+<div class="gujjar">
+    <p><a href="">Media center</a></p>
+    <p><a href="">Terms of use</a></p>
+    <p><a href="">Contact US</a></p>
+</div>
+    </footer>
+    
+    <div class="footer">
+        <button>English &#9660</button>
+        <h4>Netflix India</h4>
+        <p>The page is protected by Google reCAPTCHA to ensure you're not a bot <a href="">Learn more</a></p>
+    </div>
+</body>
+</html>
